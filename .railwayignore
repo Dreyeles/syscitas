@@ -1,0 +1,16 @@
+target/
+!target/*.jar
+src/test/
+.mvn/
+mvnw
+mvnw.cmd
+*.iml
+.idea/
+.vscode/
+*.log
+.DS_Store
+node_modules/
+.git/
+.gitignore
+README.md
+
